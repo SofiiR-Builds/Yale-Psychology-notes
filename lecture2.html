@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundations: This Is Your Brain | Yale PSYC 110 Summary</title>
+    <meta name="description" content="A comprehensive summary of Yale's Introduction to Psychology Lecture 2: Foundations of the Brain by Prof. Paul Bloom.">
+    <style>
+        :root {
+            --primary: #1e3a8a; /* Yale-ish Blue */
+            --primary-light: #3b82f6;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --text-light: #64748b;
+            --border: #e2e8f0;
+            --accent: #f59e0b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.3);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 20px auto;
+        }
+
+        .meta-tags {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            backdrop-filter: blur(4px);
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border);
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h3 {
+            color: var(--text);
+            font-size: 1.15rem;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: var(--text);
+        }
+
+        ul, ol {
+            margin-bottom: 20px;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li strong {
+            color: var(--primary);
+        }
+
+        .highlight-box {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--primary-light);
+            padding: 15px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+            font-style: italic;
+            color: #1e40af;
+        }
+
+        .example-card {
+            background-color: #fffbeb;
+            border: 1px solid #fcd34d;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .example-card h4 {
+            color: #92400e;
+            margin-bottom: 5px;
+            font-size: 1.05rem;
+        }
+
+        .example-card p {
+            color: #78350f;
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-light);
+        }
+
+        .actions {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: var(--primary-light);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            .card { padding: 20px; }
+            body { padding: 10px; }
+        }
+
+        @media print {
+            body { background: white; color: black; }
+            .card { box-shadow: none; border: 1px solid #ccc; break-inside: avoid; }
+            header { background: white; color: black; border-bottom: 2px solid black; box-shadow: none; }
+            .actions { display: none; }
+            .tag { border: 1px solid #ccc; color: black; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Foundations: This Is Your Brain</h1>
+            <p>A comprehensive summary of Yale University's Introduction to Psychology (PSYC 110), Lecture 2, taught by Professor Paul Bloom.</p>
+            <div class="meta-tags">
+                <span class="tag">🧠 Neuroscience</span>
+                <span class="tag">🎓 Yale Open Courses</span>
+                <span class="tag">📅 Recorded Spring 2007</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>📌 1. Video Summary</h2>
+                <p>This foundational lecture introduces the relationship between the mind and the brain, contrasting the intuitive, historical view of <strong>Dualism</strong> (the mind and body are separate) with the modern scientific consensus of <strong>Materialism</strong> (the mind is simply what the brain does).</p>
+                <p>Professor Bloom then provides a broad overview of neurophysiology, starting from the smallest unit (the neuron) and scaling up to neurotransmitters, brain structures (subcortical and cortical), hemispheric lateralization, and the profound mystery of how physical brain matter gives rise to subjective conscious experience (the "Hard Problem" of consciousness).</p>
+            </section>
+
+            <section class="card">
+                <h2>💡 2. Important Points</h2>
+                <ul>
+                    <li><strong>The Astonishing Hypothesis:</strong> Coined by Francis Crick, this is the idea that all human experiences—joys, sorrows, memories, and free will—are nothing more than the behavior of a vast assembly of nerve cells and their associated molecules.</li>
+                    <li><strong>The Shift from Dualism to Materialism:</strong> While dualism is our default "common sense" intuition, science rejects it because it cannot explain <em>how</em> an immaterial mind interacts with a physical body, and overwhelming evidence shows mental states are directly tied to physical brain states.</li>
+                    <li><strong>Neurons and Communication:</strong> The brain’s basic building blocks are neurons. They communicate chemically across tiny gaps called synapses. Neurons fire on an "all-or-nothing" principle, with intensity coded by the <em>number</em> of neurons firing or the <em>frequency</em> of their firing.</li>
+                    <li><strong>Brain Resilience and Speed:</strong> Unlike standard computers, the brain is highly resistant to damage (neuroplasticity) and processes information incredibly fast through <strong>massively parallel distributed processing</strong>, despite using slow biological tissue.</li>
+                    <li><strong>Brain Mapping (The Homunculus):</strong> The motor and sensory cortices contain topographical maps of the body. Brain space dedicated to a body part is proportional to its sensory/motor importance (e.g., lips, tongue, hands), not its physical size.</li>
+                    <li><strong>Hemispheric Lateralization:</strong> The brain’s two halves have specialized functions (e.g., language is typically localized in the left hemisphere for right-handed people), connected by the corpus callosum.</li>
+                    <li><strong>The "Hard Problem" of Consciousness:</strong> Even if we map every physical brain process, explaining <em>why</em> and <em>how</em> these processes produce subjective, first-person experiences (qualia) remains one of science’s greatest unsolved mysteries.</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>🔑 3. Key Concepts</h2>
+                <ul>
+                    <li><strong>Dualism:</strong> The philosophical view (championed by René Descartes) that the mind/soul is immaterial and distinct from the physical body.</li>
+                    <li><strong>Materialism / Mechanistic Conception:</strong> The scientific view that all mental states and processes are entirely the result of physical, neurochemical activity in the brain.</li>
+                    <li><strong>Neuron Anatomy:</strong> Dendrites (receive signals), Cell Body (sums signals), Axon (transmits signals), Myelin Sheath (insulation for faster transmission).</li>
+                    <li><strong>Synapse & Neurotransmitters:</strong> The chemical messengers that cross the synaptic gap to excite or inhibit the next neuron.</li>
+                    <li><strong>Agonists vs. Antagonists:</strong> Chemicals that either enhance/mimic neurotransmitter effects (agonists) or block/reduce them (antagonists).</li>
+                    <li><strong>Subcortical Structures:</strong> Ancient brain regions controlling basic survival (Medulla: heart rate/breathing; Cerebellum: balance/coordination; Hypothalamus: hunger/thirst).</li>
+                    <li><strong>Cerebral Cortex:</strong> The wrinkled outer layer of the brain responsible for higher-order functions, divided into four lobes: Frontal, Parietal, Occipital, and Temporal.</li>
+                    <li><strong>Aphasia & Agnosia:</strong> Disorders resulting from brain damage (e.g., Broca’s aphasia, prosopagnosia/face blindness) that help scientists map brain functions by observing what is lost.</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>🎬 4. Review of Examples Used</h2>
+                <p>Professor Bloom uses vivid, memorable examples to make complex neuroscience accessible:</p>
+                
+                <div class="example-card">
+                    <h4>🤖 Descartes’ Hydraulic Robots</h4>
+                    <p>Descartes observed water-powered automatons in French gardens. He concluded animals were "beast machines," but humans must have souls because humans can use language creatively, which he believed machines could never do.</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>🎬 The Matrix / Evil Demon</h4>
+                    <p>Used to illustrate Descartes’ "method of doubt." Just as Neo discovers his physical world is an illusion, Descartes argued you can doubt your body exists, but you cannot doubt that you are <em>thinking</em>.</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>🐖 Fictional Body Swaps</h4>
+                    <p>Kafka’s <em>The Metamorphosis</em> (waking up as an insect) and Homer’s <em>Odyssey</em> (men trapped in pig bodies). These show our intuitive dualism: we easily imagine the "self" surviving radical physical transformation.</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>🥩 The "Old Meat Loaf"</h4>
+                    <p>Bloom describes the physical brain as a "disgusting, gray, pulsing lump of meat" to highlight the sheer absurdity and wonder that <em>this</em> object is responsible for love, art, and consciousness.</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>🔫 The Gun Metaphor</h4>
+                    <p>A neuron fires like a gun trigger. Squeezing it harder doesn’t make it fire "more." Intensity is handled by firing <em>more</em> guns (neurons) or firing them <em>faster</em> (frequency).</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>💊 Psychopharmacology (Drugs)</h4>
+                    <p><strong>Curare:</strong> Blocks motor neurons, causing paralysis. <strong>Alcohol:</strong> Inhibits the brain's inhibitory centers first (causing social uninhibition), then excitatory centers (causing blackouts). <strong>Prozac/L-DOPA:</strong> Agonists that increase serotonin (depression) and dopamine (Parkinson’s).</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>⚡ Dr. Penfield’s Brain Zapping</h4>
+                    <p>During conscious brain surgery, stimulating specific cortical areas caused patients to move specific body parts, see colors, or hear sounds. This revealed the "homunculus" map, explaining why the tongue and hands have massive brain real estate compared to the shoulder.</p>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>🎯 5. Final Takeaway</h2>
+                <div class="highlight-box">
+                    "How it is that anything so remarkable as a state of consciousness comes about as a result of irritating nervous tissue, is just as unaccountable as the appearance of the Djinn when Aladdin rubs his lamp." — Thomas Huxley
+                </div>
+                <p>The lecture masterfully bridges philosophy, biology, and psychology. It challenges the audience to accept the "mechanistic" scientific view of the mind while acknowledging the profound tension this creates with our deeply held humanist beliefs about free will, moral responsibility, and the soul. This tension remains a central theme in modern psychology and neuroscience.</p>
+            </section>
+        </main>
+
+        <div class="actions">
+            <button class="btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
+            <button class="btn" onclick="sharePage()">🔗 Share this Page</button>
+        </div>
+
+        <footer>
+            <p>Generated summary based on Yale Open Courses: <a href="https://youtu.be/vg01Q1BI4WM" target="_blank">PSYC 110 - Lecture 2</a></p>
+            <p style="margin-top: 10px; font-size: 0.8rem;">Tip: To host this online for free, save this code as <code>index.html</code> and drag it into <a href="https://app.netlify.com/drop" target="_blank">Netlify Drop</a>.</p>
+        </footer>
+    </div>
+
+    <script>
+        async function sharePage() {
+            const shareData = {
+                title: 'Foundations: This Is Your Brain | Yale PSYC 110 Summary',
+                text: 'Check out this comprehensive summary of Yale\'s Introduction to Psychology Lecture 2 on the brain!',
+                url: window.location.href
+            };
+
+            if (navigator.share) {
+                try {
+                    await navigator.share(shareData);
+                } catch (err) {
+                    console.log('Share canceled');
+                }
+            } else {
+                // Fallback: Copy to clipboard
+                navigator.clipboard.writeText(window.location.href + "\n\n" + shareData.text).then(() => {
+                    alert('Link copied to clipboard!');
+                }).catch(err => {
+                    console.error('Failed to copy: ', err);
+                });
+            }
+        }
+    </script>
+</body>
+</html>
