@@ -3,18 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Foundations: This Is Your Brain | Yale PSYC 110 Summary</title>
-    <meta name="description" content="A comprehensive summary of Yale's Introduction to Psychology Lecture 2: Foundations of the Brain by Prof. Paul Bloom.">
+    <title>Lecture Notes 3: Foundations - Freud & The Unconscious</title>
     <style>
+        /* Base Reset and Typography */
         :root {
-            --primary: #1e3a8a; /* Yale-ish Blue */
-            --primary-light: #3b82f6;
-            --bg: #f8fafc;
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f4f7f6;
             --card-bg: #ffffff;
-            --text: #1e293b;
-            --text-light: #64748b;
-            --border: #e2e8f0;
-            --accent: #f59e0b;
+            --text-color: #333333;
+            --highlight-bg: #e8f4f8;
+            --border-color: #e0e0e0;
         }
 
         * {
@@ -25,92 +24,68 @@
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
             line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
             padding: 20px;
         }
 
+        /* Layout Container */
         .container {
-            max-width: 800px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
+        /* Header Styling */
         header {
             text-align: center;
-            padding: 40px 20px;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            margin-bottom: 40px;
+            padding: 30px 20px;
+            background: var(--primary-color);
             color: white;
-            border-radius: 16px;
-            margin-bottom: 30px;
-            box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.3);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
 
         header h1 {
             font-size: 2.2rem;
             margin-bottom: 10px;
-            font-weight: 800;
+            font-weight: 700;
         }
 
         header p {
             font-size: 1.1rem;
             opacity: 0.9;
-            max-width: 600px;
-            margin: 0 auto 20px auto;
+            font-weight: 300;
         }
 
-        .meta-tags {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-
-        .tag {
-            background: rgba(255, 255, 255, 0.2);
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            backdrop-filter: blur(4px);
-        }
-
-        .card {
+        /* Section Styling */
+        section {
             background: var(--card-bg);
-            border-radius: 12px;
             padding: 30px;
-            margin-bottom: 25px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-            border: 1px solid var(--border);
-            transition: transform 0.2s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--accent-color);
         }
 
         h2 {
-            color: var(--primary);
-            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-size: 1.6rem;
             margin-bottom: 20px;
             padding-bottom: 10px;
-            border-bottom: 2px solid var(--border);
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            border-bottom: 2px solid var(--border-color);
         }
 
         h3 {
-            color: var(--text);
-            font-size: 1.15rem;
-            margin-top: 20px;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-top: 25px;
             margin-bottom: 10px;
         }
 
         p {
             margin-bottom: 15px;
-            color: var(--text);
         }
 
         ul, ol {
@@ -122,98 +97,67 @@
             margin-bottom: 10px;
         }
 
-        li strong {
-            color: var(--primary);
-        }
-
-        .highlight-box {
-            background-color: #eff6ff;
-            border-left: 4px solid var(--primary-light);
-            padding: 15px 20px;
+        /* Highlight/Callout Box */
+        .callout {
+            background-color: var(--highlight-bg);
+            border-left: 4px solid var(--accent-color);
+            padding: 20px;
             border-radius: 0 8px 8px 0;
             margin: 20px 0;
-            font-style: italic;
-            color: #1e40af;
         }
 
-        .example-card {
-            background-color: #fffbeb;
-            border: 1px solid #fcd34d;
-            border-radius: 8px;
-            padding: 15px;
-            margin-bottom: 15px;
+        .callout h3 {
+            margin-top: 0;
+            color: var(--accent-color);
         }
 
-        .example-card h4 {
-            color: #92400e;
-            margin-bottom: 5px;
-            font-size: 1.05rem;
+        /* Table Styling */
+        .table-wrapper {
+            overflow-x: auto;
         }
 
-        .example-card p {
-            color: #78350f;
-            margin-bottom: 0;
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
             font-size: 0.95rem;
         }
 
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background-color: var(--primary);
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: var(--primary-color);
             color: white;
-            padding: 12px 24px;
-            border-radius: 8px;
-            text-decoration: none;
             font-weight: 600;
-            transition: background 0.2s;
-            border: none;
-            cursor: pointer;
-            font-size: 1rem;
         }
 
-        .btn:hover {
-            background-color: var(--primary-light);
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
         }
 
-        .actions {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-top: 30px;
-            flex-wrap: wrap;
+        tr:hover {
+            background-color: #f1f1f1;
         }
 
+        /* Footer Styling */
         footer {
             text-align: center;
-            padding: 40px 20px;
-            color: var(--text-light);
+            padding: 20px;
+            color: #777;
             font-size: 0.9rem;
-            border-top: 1px solid var(--border);
             margin-top: 40px;
+            border-top: 1px solid var(--border-color);
         }
 
-        footer a {
-            color: var(--primary-light);
-            text-decoration: none;
-        }
-
-        footer a:hover {
-            text-decoration: underline;
-        }
-
+        /* Responsive Design */
         @media (max-width: 600px) {
-            header h1 { font-size: 1.8rem; }
-            .card { padding: 20px; }
-            body { padding: 10px; }
-        }
-
-        @media print {
-            body { background: white; color: black; }
-            .card { box-shadow: none; border: 1px solid #ccc; break-inside: avoid; }
-            header { background: white; color: black; border-bottom: 2px solid black; box-shadow: none; }
-            .actions { display: none; }
-            .tag { border: 1px solid #ccc; color: black; }
+            header h1 { font-size: 1.6rem; }
+            section { padding: 20px; }
+            th, td { padding: 10px; font-size: 0.85rem; }
         }
     </style>
 </head>
@@ -221,132 +165,137 @@
 
     <div class="container">
         <header>
-            <h1>Foundations: This Is Your Brain</h1>
-            <p>A comprehensive summary of Yale University's Introduction to Psychology (PSYC 110), Lecture 2, taught by Professor Paul Bloom.</p>
-            <div class="meta-tags">
-                <span class="tag">🧠 Neuroscience</span>
-                <span class="tag">🎓 Yale Open Courses</span>
-                <span class="tag">📅 Recorded Spring 2007</span>
-            </div>
+            <h1>Lecture Notes 3</h1>
+            <p>Foundations: Freud & The Dynamic Unconscious<br>
+            <em>Based on Yale University PSYC 110 (Prof. Paul Bloom) & Stanford Human Behavioral Biology (Prof. Robert Sapolsky)</em></p>
         </header>
 
         <main>
-            <section class="card">
-                <h2>📌 1. Video Summary</h2>
-                <p>This foundational lecture introduces the relationship between the mind and the brain, contrasting the intuitive, historical view of <strong>Dualism</strong> (the mind and body are separate) with the modern scientific consensus of <strong>Materialism</strong> (the mind is simply what the brain does).</p>
-                <p>Professor Bloom then provides a broad overview of neurophysiology, starting from the smallest unit (the neuron) and scaling up to neurotransmitters, brain structures (subcortical and cortical), hemispheric lateralization, and the profound mystery of how physical brain matter gives rise to subjective conscious experience (the "Hard Problem" of consciousness).</p>
-            </section>
-
-            <section class="card">
-                <h2>💡 2. Important Points</h2>
-                <ul>
-                    <li><strong>The Astonishing Hypothesis:</strong> Coined by Francis Crick, this is the idea that all human experiences—joys, sorrows, memories, and free will—are nothing more than the behavior of a vast assembly of nerve cells and their associated molecules.</li>
-                    <li><strong>The Shift from Dualism to Materialism:</strong> While dualism is our default "common sense" intuition, science rejects it because it cannot explain <em>how</em> an immaterial mind interacts with a physical body, and overwhelming evidence shows mental states are directly tied to physical brain states.</li>
-                    <li><strong>Neurons and Communication:</strong> The brain’s basic building blocks are neurons. They communicate chemically across tiny gaps called synapses. Neurons fire on an "all-or-nothing" principle, with intensity coded by the <em>number</em> of neurons firing or the <em>frequency</em> of their firing.</li>
-                    <li><strong>Brain Resilience and Speed:</strong> Unlike standard computers, the brain is highly resistant to damage (neuroplasticity) and processes information incredibly fast through <strong>massively parallel distributed processing</strong>, despite using slow biological tissue.</li>
-                    <li><strong>Brain Mapping (The Homunculus):</strong> The motor and sensory cortices contain topographical maps of the body. Brain space dedicated to a body part is proportional to its sensory/motor importance (e.g., lips, tongue, hands), not its physical size.</li>
-                    <li><strong>Hemispheric Lateralization:</strong> The brain’s two halves have specialized functions (e.g., language is typically localized in the left hemisphere for right-handed people), connected by the corpus callosum.</li>
-                    <li><strong>The "Hard Problem" of Consciousness:</strong> Even if we map every physical brain process, explaining <em>why</em> and <em>how</em> these processes produce subjective, first-person experiences (qualia) remains one of science’s greatest unsolved mysteries.</li>
-                </ul>
-            </section>
-
-            <section class="card">
-                <h2>🔑 3. Key Concepts</h2>
-                <ul>
-                    <li><strong>Dualism:</strong> The philosophical view (championed by René Descartes) that the mind/soul is immaterial and distinct from the physical body.</li>
-                    <li><strong>Materialism / Mechanistic Conception:</strong> The scientific view that all mental states and processes are entirely the result of physical, neurochemical activity in the brain.</li>
-                    <li><strong>Neuron Anatomy:</strong> Dendrites (receive signals), Cell Body (sums signals), Axon (transmits signals), Myelin Sheath (insulation for faster transmission).</li>
-                    <li><strong>Synapse & Neurotransmitters:</strong> The chemical messengers that cross the synaptic gap to excite or inhibit the next neuron.</li>
-                    <li><strong>Agonists vs. Antagonists:</strong> Chemicals that either enhance/mimic neurotransmitter effects (agonists) or block/reduce them (antagonists).</li>
-                    <li><strong>Subcortical Structures:</strong> Ancient brain regions controlling basic survival (Medulla: heart rate/breathing; Cerebellum: balance/coordination; Hypothalamus: hunger/thirst).</li>
-                    <li><strong>Cerebral Cortex:</strong> The wrinkled outer layer of the brain responsible for higher-order functions, divided into four lobes: Frontal, Parietal, Occipital, and Temporal.</li>
-                    <li><strong>Aphasia & Agnosia:</strong> Disorders resulting from brain damage (e.g., Broca’s aphasia, prosopagnosia/face blindness) that help scientists map brain functions by observing what is lost.</li>
-                </ul>
-            </section>
-
-            <section class="card">
-                <h2>🎬 4. Review of Examples Used</h2>
-                <p>Professor Bloom uses vivid, memorable examples to make complex neuroscience accessible:</p>
+            <!-- Section 1: Detailed Summary -->
+            <section id="summary">
+                <h2>📚 Detailed Lecture Summary: Sigmund Freud</h2>
                 
-                <div class="example-card">
-                    <h4>🤖 Descartes’ Hydraulic Robots</h4>
-                    <p>Descartes observed water-powered automatons in French gardens. He concluded animals were "beast machines," but humans must have souls because humans can use language creatively, which he believed machines could never do.</p>
-                </div>
+                <h3>1. Historical Context & Scope</h3>
+                <p>Freud and B.F. Skinner created "grand theories" attempting to explain everything from child development and mental illness to religion, war, and love. Freud was a highly productive but controversial figure, known for his aggressive defense of psychoanalysis and his radical challenge to the idea that humans are purely rational and good.</p>
 
-                <div class="example-card">
-                    <h4>🎬 The Matrix / Evil Demon</h4>
-                    <p>Used to illustrate Descartes’ "method of doubt." Just as Neo discovers his physical world is an illusion, Descartes argued you can doubt your body exists, but you cannot doubt that you are <em>thinking</em>.</p>
-                </div>
+                <h3>2. Core Freudian Concepts</h3>
+                <ul>
+                    <li><strong>Unconscious Motivation:</strong> The radical idea that we do not truly know why we do what we do. Conscious explanations often mask deeper, hidden desires.</li>
+                    <li><strong>The Tripartite Mind:</strong>
+                        <ul>
+                            <li><strong>The Id:</strong> Present at birth. Operates on the <em>Pleasure Principle</em>. Demands immediate gratification (food, sex, warmth).</li>
+                            <li><strong>The Ego:</strong> Develops to cope with reality. Operates on the <em>Reality Principle</em>. The conscious "self" mediating between desires and reality.</li>
+                            <li><strong>The Superego:</strong> The internalized rules of parents and society (the conscience). Often rigid and shaming.</li>
+                        </ul>
+                    </li>
+                </ul>
 
-                <div class="example-card">
-                    <h4>🐖 Fictional Body Swaps</h4>
-                    <p>Kafka’s <em>The Metamorphosis</em> (waking up as an insect) and Homer’s <em>Odyssey</em> (men trapped in pig bodies). These show our intuitive dualism: we easily imagine the "self" surviving radical physical transformation.</p>
-                </div>
+                <h3>3. Psychosexual Development Stages</h3>
+                <p>Freud believed personality develops in stages. Fixation at any stage leads to specific adult traits:</p>
+                <ul>
+                    <li><strong>Oral Stage:</strong> Focus on the mouth. Premature weaning may lead to an "oral personality" (needy, dependent).</li>
+                    <li><strong>Anal Stage:</strong> Focus on toilet training. Harsh training may lead to an "anal personality" (compulsive, overly clean, stingy).</li>
+                    <li><strong>Phallic Stage & Oedipus Complex:</strong> Focus shifts to genitals. Unconscious desire for the opposite-sex parent and rivalry with the same-sex parent, resolved through repression.</li>
+                    <li><strong>Latency & Genital Stages:</strong> Repression of sexual feelings, followed by the emergence of mature adult sexuality.</li>
+                </ul>
 
-                <div class="example-card">
-                    <h4>🥩 The "Old Meat Loaf"</h4>
-                    <p>Bloom describes the physical brain as a "disgusting, gray, pulsing lump of meat" to highlight the sheer absurdity and wonder that <em>this</em> object is responsible for love, art, and consciousness.</p>
-                </div>
+                <h3>4. Defense Mechanisms</h3>
+                <p>To keep the Id’s disturbing desires from reaching consciousness, the Ego uses defense mechanisms:</p>
+                <ul>
+                    <li><strong>Sublimation:</strong> Channeling unacceptable energy into socially acceptable outlets (e.g., art, sports).</li>
+                    <li><strong>Displacement:</strong> Redirecting emotions to a safer target (e.g., kicking the dog instead of confronting an abusive father).</li>
+                    <li><strong>Projection:</strong> Attributing your own unacceptable desires to someone else.</li>
+                    <li><strong>Rationalization:</strong> Creating socially acceptable excuses for bad behavior.</li>
+                    <li><strong>Regression:</strong> Reverting to earlier, childish behaviors under stress.</li>
+                </ul>
 
-                <div class="example-card">
-                    <h4>🔫 The Gun Metaphor</h4>
-                    <p>A neuron fires like a gun trigger. Squeezing it harder doesn’t make it fire "more." Intensity is handled by firing <em>more</em> guns (neurons) or firing them <em>faster</em> (frequency).</p>
-                </div>
+                <h3>5. Scientific Criticisms</h3>
+                <p>Modern psychology largely rejects Freudian practice because his theories are <strong>unfalsifiable</strong> (they can't be tested or proven wrong, as any denial is labeled "repression"). Furthermore, cross-cultural studies show no link between toilet training and adult personalities, and psychoanalysis is generally less effective than modern, evidence-based therapies.</p>
 
-                <div class="example-card">
-                    <h4>💊 Psychopharmacology (Drugs)</h4>
-                    <p><strong>Curare:</strong> Blocks motor neurons, causing paralysis. <strong>Alcohol:</strong> Inhibits the brain's inhibitory centers first (causing social uninhibition), then excitatory centers (causing blackouts). <strong>Prozac/L-DOPA:</strong> Agonists that increase serotonin (depression) and dopamine (Parkinson’s).</p>
-                </div>
-
-                <div class="example-card">
-                    <h4>⚡ Dr. Penfield’s Brain Zapping</h4>
-                    <p>During conscious brain surgery, stimulating specific cortical areas caused patients to move specific body parts, see colors, or hear sounds. This revealed the "homunculus" map, explaining why the tongue and hands have massive brain real estate compared to the shoulder.</p>
-                </div>
+                <h3>6. The Counter-Argument: The Unconscious in Modern Psychology</h3>
+                <p>Despite rejecting Freud’s specifics, modern science validates his <strong>core idea</strong>: the dynamic unconscious. Examples include:</p>
+                <ul>
+                    <li><strong>Automaticity:</strong> Expert skills (like driving) happen unconsciously on "autopilot."</li>
+                    <li><strong>Effort Justification:</strong> Going through a terrible initiation (hazing) makes you like a group <em>more</em>, without consciously realizing why.</li>
+                    <li><strong>Subliminal Priming:</strong> Flashing subliminal death-related words makes people unknowingly more nationalistic and prejudiced.</li>
+                    <li><strong>Implicit Bias:</strong> People hold strong racial or social prejudices that they are genuinely unaware of and cannot consciously control.</li>
+                </ul>
             </section>
 
-            <section class="card">
-                <h2>🎯 5. Final Takeaway</h2>
-                <div class="highlight-box">
-                    "How it is that anything so remarkable as a state of consciousness comes about as a result of irritating nervous tissue, is just as unaccountable as the appearance of the Djinn when Aladdin rubs his lamp." — Thomas Huxley
+            <!-- Section 2: Key Takeaways -->
+            <section id="takeaways">
+                <h2>💡 Important Points / Key Takeaways</h2>
+                <ul>
+                    <li><strong>Freud is a "Victim of His Own Success":</strong> We underestimate his importance today because his core idea (the unconscious mind) has become so embedded in our culture that we forget it was once a revolutionary concept.</li>
+                    <li><strong>Separate the Baby from the Bathwater:</strong> Freud’s <em>specific</em> theories (Oedipus complex, penis envy) are largely rejected as unscientific. However, his <em>general</em> theory (hidden, unconscious forces drive behavior) is a foundational pillar of modern psychology.</li>
+                    <li><strong>The Mind is Not Transparent:</strong> Introspection is unreliable. We do not have direct access to the true reasons behind our likes, dislikes, decisions, and prejudices.</li>
+                    <li><strong>Psychology vs. Humanities:</strong> While Freud is rarely studied as a scientific practitioner in modern psychology departments, his work remains massively influential in literature, history, and philosophy.</li>
+                </ul>
+            </section>
+
+            <!-- Section 3: The Sapolsky Perspective -->
+            <section id="sapolsky">
+                <h2>🧠 The Robert Sapolsky Perspective</h2>
+                
+                <div class="callout">
+                    <h3>✅ Is your thought correct?</h3>
+                    <p><strong>Your intuition is highly perceptive, but with a crucial scientific nuance.</strong> Robert Sapolsky (Stanford neurobiologist) does <em>not</em> say that childhood doesn’t matter. In fact, he has extensive research showing that early life stress profoundly shapes the developing brain. What he <em>does</em> argue against is <strong>childhood determinism</strong>—the fatalistic idea that your childhood irreversibly seals your fate, or that Freud’s specific psychosexual theories are scientifically valid.</p>
                 </div>
-                <p>The lecture masterfully bridges philosophy, biology, and psychology. It challenges the audience to accept the "mechanistic" scientific view of the mind while acknowledging the profound tension this creates with our deeply held humanist beliefs about free will, moral responsibility, and the soul. This tension remains a central theme in modern psychology and neuroscience.</p>
+
+                <h3>1. He Destroys Freudian Childhood Theories</h3>
+                <p>Just like Professor Bloom, Sapolsky rejects Freud’s specific claims. He points out there is zero empirical evidence linking toilet training to adult personality traits, or that the Oedipus/Electra complexes are universal developmental stages.</p>
+
+                <h3>2. He Affirms that Childhood <em>Biologically</em> Matters</h3>
+                <p>Sapolsky presents massive evidence that childhood trauma, neglect, or chronic stress physically alters the brain. It can dysregulate the body’s stress-response system (elevated cortisol), stunt the growth of the hippocampus, and cause epigenetic changes that alter how genes related to stress are expressed in adulthood.</p>
+
+                <h3>3. The Crucial Nuance: Neuroplasticity (Childhood is Not Destiny)</h3>
+                <p>Sapolsky fiercely argues against rigid <strong>"critical periods"</strong>—the idea that "the die is cast" by age 5. He emphasizes that the human brain remains <strong>plastic</strong> throughout life. While early life stress creates a predisposition, later environments, strong relationships, therapy, and conscious choices can literally rewire the brain and override early programming. <em>Biology is a framework of probabilities, not a rigid script.</em></p>
+            </section>
+
+            <!-- Section 4: Comparison Table -->
+            <section id="comparison">
+                <h2>🆚 Freud vs. Sapolsky on Childhood Development</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Aspect</th>
+                                <th>Sigmund Freud’s View</th>
+                                <th>Robert Sapolsky’s View</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>How childhood shapes us</strong></td>
+                                <td>Through symbolic, unconscious psychosexual conflicts (e.g., penis envy, Oedipus complex).</td>
+                                <td>Through measurable biological mechanisms (e.g., stress hormones, neuroplasticity, epigenetics).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Is it scientific?</strong></td>
+                                <td>No. It is largely unfalsifiable and relies on post-hoc rationalization.</td>
+                                <td>Yes. It can be measured via brain scans, hormone assays, and longitudinal studies.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Is it permanent?</strong></td>
+                                <td>Yes. Fixations at early stages permanently warp adult personality.</td>
+                                <td>No. The brain is plastic. Later positive experiences can heal and rewire early damage.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Core Philosophy</strong></td>
+                                <td>Psychological Determinism (driven by hidden, symbolic childhood trauma).</td>
+                                <td>Biological Probability (childhood loads the gun, but environment and neuroplasticity pull the trigger).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
         </main>
 
-        <div class="actions">
-            <button class="btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
-            <button class="btn" onclick="sharePage()">🔗 Share this Page</button>
-        </div>
-
         <footer>
-            <p>Generated summary based on Yale Open Courses: <a href="https://youtu.be/vg01Q1BI4WM" target="_blank">PSYC 110 - Lecture 2</a></p>
-            <p style="margin-top: 10px; font-size: 0.8rem;">Tip: To host this online for free, save this code as <code>index.html</code> and drag it into <a href="https://app.netlify.com/drop" target="_blank">Netlify Drop</a>.</p>
+            <p>Generated for Educational Purposes | Sources: Yale Open Courses (PSYC 110), Stanford Human Behavioral Biology</p>
+            <p>&copy; 2026 Lecture Notes Archive</p>
         </footer>
     </div>
 
-    <script>
-        async function sharePage() {
-            const shareData = {
-                title: 'Foundations: This Is Your Brain | Yale PSYC 110 Summary',
-                text: 'Check out this comprehensive summary of Yale\'s Introduction to Psychology Lecture 2 on the brain!',
-                url: window.location.href
-            };
-
-            if (navigator.share) {
-                try {
-                    await navigator.share(shareData);
-                } catch (err) {
-                    console.log('Share canceled');
-                }
-            } else {
-                // Fallback: Copy to clipboard
-                navigator.clipboard.writeText(window.location.href + "\n\n" + shareData.text).then(() => {
-                    alert('Link copied to clipboard!');
-                }).catch(err => {
-                    console.error('Failed to copy: ', err);
-                });
-            }
-        }
-    </script>
 </body>
 </html>
